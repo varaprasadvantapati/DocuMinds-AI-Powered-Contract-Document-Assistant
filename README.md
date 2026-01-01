@@ -1,0 +1,1 @@
+# DocuMinds-AI-Powered-Contract-Document-Assistant
